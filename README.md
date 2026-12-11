@@ -11,3 +11,5 @@ You need a Vencord source checkout (see the [Vencord docs](https://docs.vencord.
 3. Enable `SplitLargeMessages` in Settings > Plugins
 
 The delay between split messages can be changed in the plugin settings
+
+<img width="5240" height="2944" alt="SplitMessages Thumbnail" src="https://github.com/user-attachments/assets/b5f71af4-4bf9-4ba6-b00d-da7b17d5d995" />
