@@ -4,10 +4,10 @@ A Vencord plugin that splits messages over Discord's character limit into severa
 
 ## Install
 
-You need a Vencord source checkout (see the [Vencord docs](https://docs.vencord.dev/installing/)).
+You need a Vencord source checkout (see the [Vencord docs](https://docs.vencord.dev/installing/))
 
-1. Copy this folder into `src/userplugins/splitLargeMessages` inside your Vencord checkout.
-2. Run `pnpm build` and inject Vencord as usual.
-3. Enable `SplitLargeMessages` in Settings > Plugins.
+1. Copy this folder into `src/userplugins/splitLargeMessages` inside your Vencord checkout
+2. Run `pnpm build` and inject Vencord as usual
+3. Enable `SplitLargeMessages` in Settings > Plugins
 
-The delay between split messages can be changed in the plugin settings.
+The delay between split messages can be changed in the plugin settings
